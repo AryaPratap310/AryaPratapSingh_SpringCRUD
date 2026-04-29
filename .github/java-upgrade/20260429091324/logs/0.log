@@ -1,0 +1,160 @@
+2026-04-29T09:13:24.553Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-04-29T09:13:24.554Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: gpt-4.1, input: {
+  "event": "precheckCompleted",
+  "phase": "precheck",
+  "projectPath": "c:\\Users\\91956\\Desktop\\test",
+  "status": "succeeded"
+}}).
+2026-04-29T09:13:24.555Z [INFO] [Tool.invoke] do invoke.
+2026-04-29T09:13:24.564Z [INFO] Project c:\Users\91956\Desktop\test is a maven project, try to get java version from pom.xml
+2026-04-29T09:13:24.566Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'precheckCompleted' reported!\nSession ID: 20260429091324,\nSession Dir: c:\\Users\\91956\\Desktop\\test\\.github\\java-upgrade\\20260429091324"
+}}).
+2026-04-29T09:13:24.567Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-04-29T09:13:24.570Z [INFO] Project java version: 17
+2026-04-29T09:13:24.571Z [INFO] Maven project detected.
+2026-04-29T09:13:24.572Z [INFO] Build tool type: mvn
+2026-04-29T09:13:24.922Z [INFO] JDK: undefined
+2026-04-29T09:13:24.923Z [ERROR] Failed to detect or resolve JDK for the project at c:\Users\91956\Desktop\test.
+2026-04-29T09:13:24.924Z [WARN] [ReportEventTool] Full project info unavailable, attempting lightweight fallback: UserError: Failed to detect or resolve JDK for the project at c:\Users\91956\Desktop\test. Please ensure JDK 17 is installed and properly configured on the machine.
+2026-04-29T09:13:24.929Z [INFO] Maven project detected.
+2026-04-29T09:13:24.931Z [INFO] Project c:\Users\91956\Desktop\test is a maven project, try to get java version from pom.xml
+2026-04-29T09:13:27.668Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-04-29T09:13:27.669Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "event": "planGenerationStarted",
+  "phase": "plan",
+  "projectPath": "c:\\Users\\91956\\Desktop\\test",
+  "sessionId": "20260429091324",
+  "status": "succeeded"
+}}).
+2026-04-29T09:13:27.670Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-04-29T09:13:27.671Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-04-29T09:13:27.671Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-04-29T09:13:27.740Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-04-29T09:13:27.741Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: gpt-4.1, input: {
+  "event": "planGenerationStarted",
+  "phase": "plan",
+  "projectPath": "c:\\Users\\91956\\Desktop\\test",
+  "sessionId": "20260429091324",
+  "status": "succeeded"
+}}).
+2026-04-29T09:13:27.742Z [INFO] [Tool.invoke] do invoke.
+2026-04-29T09:13:27.744Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'planGenerationStarted' reported!\nSession ID: 20260429091324,\nSession Dir: c:\\Users\\91956\\Desktop\\test\\.github\\java-upgrade\\20260429091324"
+}}).
+2026-04-29T09:13:27.744Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-04-29T09:13:32.866Z [INFO] ---------------------prepare appmod-list-jdks----------------------
+2026-04-29T09:13:32.867Z [INFO] [Tool.prepareInvocation]({name: appmod-list-jdks, input: {
+  "sessionId": "20260429091324"
+}}).
+2026-04-29T09:13:32.867Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-04-29T09:13:32.868Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "List jdks"
+}}).
+2026-04-29T09:13:32.869Z [INFO] ----------------------prepared appmod-list-jdks----------------------
+2026-04-29T09:13:32.938Z [INFO] ----------------------invoke appmod-list-jdks----------------------
+2026-04-29T09:13:32.939Z [INFO] [Tool.invoke]({name: appmod-list-jdks, modelId: gpt-4.1, input: {
+  "sessionId": "20260429091324"
+}}).
+2026-04-29T09:13:32.940Z [INFO] [Tool.invoke] do invoke.
+2026-04-29T09:13:32.963Z [INFO] [Tool.invoke]({result: {
+  "message": "We found following jdks in your system:\n\n1. Java 22.0.1\n   📁 Path: C:\\Program Files\\Java\\jdk-22\\bin\n   🏷️ Source: others\n\nTotal: 1 JDK installation(s) found"
+}}).
+2026-04-29T09:13:32.964Z [INFO] ----------------------invoked appmod-list-jdks----------------------
+2026-04-29T09:13:32.984Z [INFO] ---------------------prepare appmod-list-mavens----------------------
+2026-04-29T09:13:32.985Z [INFO] [Tool.prepareInvocation]({name: appmod-list-mavens, input: {
+  "sessionId": "20260429091324",
+  "includeVersion": true
+}}).
+2026-04-29T09:13:32.986Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-04-29T09:13:32.987Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "List mavens"
+}}).
+2026-04-29T09:13:32.987Z [INFO] ----------------------prepared appmod-list-mavens----------------------
+2026-04-29T09:13:33.060Z [INFO] ----------------------invoke appmod-list-mavens----------------------
+2026-04-29T09:13:33.061Z [INFO] [Tool.invoke]({name: appmod-list-mavens, modelId: gpt-4.1, input: {
+  "sessionId": "20260429091324",
+  "includeVersion": true
+}}).
+2026-04-29T09:13:33.062Z [INFO] [Tool.invoke] do invoke.
+2026-04-29T09:13:33.071Z [INFO] [Tool.invoke]({result: {
+  "message": "No Maven installations found."
+}}).
+2026-04-29T09:13:33.072Z [INFO] ----------------------invoked appmod-list-mavens----------------------
+2026-04-29T09:16:32.821Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-04-29T09:16:32.823Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "event": "planReviewed",
+  "phase": "plan",
+  "projectPath": "c:\\Users\\91956\\Desktop\\test",
+  "sessionId": "20260429091324",
+  "status": "succeeded"
+}}).
+2026-04-29T09:16:32.824Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-04-29T09:16:32.825Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-04-29T09:16:32.825Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-04-29T09:16:32.890Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-04-29T09:16:32.891Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: gpt-4.1, input: {
+  "event": "planReviewed",
+  "phase": "plan",
+  "projectPath": "c:\\Users\\91956\\Desktop\\test",
+  "sessionId": "20260429091324",
+  "status": "succeeded"
+}}).
+2026-04-29T09:16:32.892Z [INFO] [Tool.invoke] do invoke.
+2026-04-29T09:16:32.894Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'planReviewed' reported!\nSession ID: 20260429091324,\nSession Dir: c:\\Users\\91956\\Desktop\\test\\.github\\java-upgrade\\20260429091324"
+}}).
+2026-04-29T09:16:32.895Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-04-29T09:16:36.946Z [INFO] ---------------------prepare appmod-confirm-upgrade-plan----------------------
+2026-04-29T09:16:36.947Z [INFO] [Tool.prepareInvocation]({name: appmod-confirm-upgrade-plan, input: {
+  "sessionId": "20260429091324"
+}}).
+2026-04-29T09:16:36.948Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-04-29T09:16:36.950Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Review [upgrade plan](file:///c:/Users/91956/Desktop/test/.github/java-upgrade/20260429091324/plan.md)",
+  "confirmationMessages": {
+    "title": "Plan generated",
+    "message": "Please review the generated plan and make any necessary adjustments before proceeding. You can modify the generated [`plan.md`](file:///c:/Users/91956/Desktop/test/.github/java-upgrade/20260429091324/plan.md) directly."
+  }
+}}).
+2026-04-29T09:16:36.951Z [INFO] ----------------------prepared appmod-confirm-upgrade-plan----------------------
+2026-04-29T09:18:20.434Z [INFO] ----------------------invoke appmod-confirm-upgrade-plan----------------------
+2026-04-29T09:18:20.435Z [INFO] [Tool.invoke]({name: appmod-confirm-upgrade-plan, modelId: gpt-4.1, input: {
+  "sessionId": "20260429091324"
+}}).
+2026-04-29T09:18:20.436Z [INFO] [Tool.invoke] do invoke.
+2026-04-29T09:18:20.437Z [INFO] Upgrade plan confirmed successfully.
+2026-04-29T09:18:20.443Z [INFO] [Tool.invoke]({result: {
+  "message": "Generated plan is reviewed and confirmed by the user! the upgrade process will start now and be tracked in markdown file: c:\\Users\\91956\\Desktop\\test\\.github\\java-upgrade\\20260429091324\\progress.md."
+}}).
+2026-04-29T09:18:20.444Z [INFO] ----------------------invoked appmod-confirm-upgrade-plan----------------------
+2026-04-29T09:18:28.405Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-04-29T09:18:28.406Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "event": "planExecutionStarted",
+  "phase": "execute",
+  "projectPath": "c:\\Users\\91956\\Desktop\\test",
+  "sessionId": "20260429091324",
+  "status": "succeeded"
+}}).
+2026-04-29T09:18:28.407Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-04-29T09:18:28.408Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-04-29T09:18:28.409Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-04-29T09:18:28.476Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-04-29T09:18:28.477Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: gpt-4.1, input: {
+  "event": "planExecutionStarted",
+  "phase": "execute",
+  "projectPath": "c:\\Users\\91956\\Desktop\\test",
+  "sessionId": "20260429091324",
+  "status": "succeeded"
+}}).
+2026-04-29T09:18:28.478Z [INFO] [Tool.invoke] do invoke.
+2026-04-29T09:18:28.609Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'planExecutionStarted' reported!\nSession ID: 20260429091324,\nSession Dir: c:\\Users\\91956\\Desktop\\test\\.github\\java-upgrade\\20260429091324"
+}}).
+2026-04-29T09:18:28.610Z [INFO] ----------------------invoked appmod-report-event----------------------
